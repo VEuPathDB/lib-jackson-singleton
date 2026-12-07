@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
   `maven-publish`
-  kotlin("jvm") version "2.4.21"
+  kotlin("jvm") version "2.5.0"
   id("org.jetbrains.dokka") version "2.3.0"
 }
 
